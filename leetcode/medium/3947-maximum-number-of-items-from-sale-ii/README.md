@@ -62,9 +62,9 @@ C++
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8.5 MB  
-**Submitted:** 2026-11-28T14:12:27.033Z  
+**Runtime:** 135 ms (beats 44.00%)  
+**Memory:** 344.8 MB (beats 19.00%)  
+**Submitted:** 2026-11-28T14:12:46.089Z  
 
 ```cpp
 class Solution {
