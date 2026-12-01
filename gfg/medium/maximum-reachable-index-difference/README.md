@@ -40,7 +40,7 @@ Explanation: Start from index 0 ('a'). Jump to index 1 ('b') because 'b' is the 
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T15:51:32.147Z  
+**Submitted:** 2026-12-01T15:51:53.702Z  
 
 ```cpp
 class Solution {
