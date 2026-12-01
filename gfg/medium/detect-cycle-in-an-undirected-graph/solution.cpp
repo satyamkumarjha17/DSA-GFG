@@ -1,0 +1,32 @@
+class Solution {
+public:
+    bool isCycle(vector<vector<int>>& adj) {
+        int V = adj.size();
+        vector<int> vis(V, 0);
+
+        for (int i = 0; i < V; i++) {
+            if (!vis[i]) {
+                queue<pair<int, int>> q;
+                q.push({i, -1});
+                vis[i] = 1;
+
+                while (!q.empty()) {
+                    auto [node, parent] = q.front();
+                    q.pop();
+
+                    for (auto it : adj[node]) {
+                        if (!vis[it]) {
+                            vis[it] = 1;
+                            q.push({it, node});
+                        }
+                        else if (it != parent) {
+                            return true;
+                        }
+                    }
+                }
+            }
+        }
+
+        return false;
+    }
+};
