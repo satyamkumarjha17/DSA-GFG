@@ -46,9 +46,9 @@ C++
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 7.8 MB  
-**Submitted:** 2026-12-11T14:26:58.802Z  
+**Runtime:** 25 ms (beats 62.94%)  
+**Memory:** 43.3 MB (beats 50.00%)  
+**Submitted:** 2026-12-11T14:27:03.281Z  
 
 ```cpp
 class Solution {
