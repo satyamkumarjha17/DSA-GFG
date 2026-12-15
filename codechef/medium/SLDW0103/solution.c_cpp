@@ -1,0 +1,21 @@
+class Solution {
+public:
+    int longestUniqueSubstring(string s) {
+        // write your code here 
+        vector<int> lastSeen(26, -1);
+        int left = 0;
+        int maxLength = 0;
+        
+        for(int right = 0; right<s.length(); right++){
+            int index = s[right] - 'a';
+            
+            if(lastSeen[index]>=left){
+                left = lastSeen[index] +1;
+            }
+            lastSeen[index] = right;
+            int currentLength = right - left + 1;
+            maxLength = max(maxLength, currentLength);
+            }
+            return maxLength;
+    }
+};
