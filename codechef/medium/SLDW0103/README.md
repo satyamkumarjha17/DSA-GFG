@@ -78,27 +78,31 @@ abcccdefg
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T10:35:45.189Z  
+**Submitted:** 2026-12-15T10:41:20.384Z  
 
 ```c_cpp
 class Solution {
 public:
     int longestUniqueSubstring(string s) {
         // write your code here 
-        vector<int> lastSeen(26, -1);
+        vector<int> lastSeen(128, -1);
+        
         int left = 0;
         int maxLength = 0;
         
         for(int right = 0; right<s.length(); right++){
-            int index = s[right] - 'a';
+            int index = (unsigned char)s[right];
             
             if(lastSeen[index]>=left){
                 left = lastSeen[index] +1;
             }
+            
             lastSeen[index] = right;
+            
             int currentLength = right - left + 1;
             maxLength = max(maxLength, currentLength);
             }
+            
             return maxLength;
     }
 };
