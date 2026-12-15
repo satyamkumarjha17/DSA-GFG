@@ -51,7 +51,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T09:52:45.368Z  
+**Submitted:** 2026-12-15T09:52:54.092Z  
 
 ```c_cpp
 /*struct Node {
